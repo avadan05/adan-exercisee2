@@ -1,6 +1,6 @@
-import { View, Text, Button, StyleSheet } from "react-native";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useState } from "react";
+import { Button, StyleSheet, Text, View } from "react-native";
 
 let highestScore = 0;
 

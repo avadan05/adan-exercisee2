@@ -1,6 +1,6 @@
-import { View, Text, TouchableOpacity, StyleSheet } from "react-native";
-import { useState } from "react";
 import { useRouter } from "expo-router";
+import { useState } from "react";
+import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { questions } from "../questions";
 
 export default function QuizScreen() {
@@ -60,7 +60,9 @@ export default function QuizScreen() {
           ]}
           onPress={() => handleAnswer(key)}
         >
-          <Text>{key}. {value}</Text>
+          <Text>
+            {key}. {value}
+          </Text>
         </TouchableOpacity>
       ))}
 
